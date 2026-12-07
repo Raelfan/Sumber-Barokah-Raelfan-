@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <meta name="theme-color" content="#000" />
+    <meta name="msapplication-navbutton-color" content="#000" />
+    <meta content="yes" name="apple-mobile-web-app-capable" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#000" />
+    <meta
+      name="description"
+      content="Discover fresh, handcrafted breads at BubbleBakery. Enjoy a variety of delicious options baked daily."
+    />
+    <meta
+      name="keywords"
+      content="bakery, fresh bread, pastries, croissants, sweet bread"
+    />
+    <meta name="author" content="BubbleBakery" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/logo/logo.svg"
+      type="image/x-icon"
+    />
+    <title>
+      Sumber Barokah Raelfan – Aluminium Furniture & Custom Design.
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <div class="logo">
+          <h3 onclick="window.location.href=''">
+            <i class="fa-solid fa-burger fa-bounce" style="color: #c7a17a"></i
+            >&nbsp;Sumber Barokah Raelfan
+          </h3>
+        </div>
+        <nav class="navigation">
+          <h3 class="pb-2 brand d-none" onclick="window.location.href=''">
+            <i class="fa-solid fa-burger fa-bounce" style="color: #c7a17a"></i
+            >&nbsp;Sumber Barokah Raelfan
+          </h3>
+          <li>
+            <a
+              class="active"
+              href="#"
+              id="home-nav"
+              onclick="scrollToSection(event, 'home', 'home-nav')"
+              ><i class="fa-solid fa-house"></i>&ensp;Beranda</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="product-nav"
+              onclick="scrollToSection(event, 'products', 'product-nav')"
+              ><i class="fa-solid fa-box-archive"></i>&ensp;Daftar Produk</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="service-nav"
+              onclick="scrollToSection(event, 'faq', 'service-nav')"
+              ><i class="fa-solid fa-user-gear"></i>&ensp;Layanan</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="order-nav"
+              onclick="scrollToSection(event, 'services', 'order-nav')"
+              ><i class="fa-solid fa-cart-shopping"></i>&ensp;Pemesanan</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="about-us"
+              onclick="scrollToSection(event, 'about', 'about-us')"
+              ><i class="fa-solid fa-users"></i>&ensp;Tentang Kami</a
+            >
+          </li>
+        </nav>
+        <div class="bars">
+          <img
+            src="assets/images/others/menu.png"
+            alt="hamburger-menu"
+            class="bar"
+          />
+        </div>
+      </div>
+    </header>
+    <div class="home-section" id="home">
+      <div class="home-content">
+        <h1 style="color: #edf2f7">
+          Dirancang dengan Kualitas, Dihadirkan untuk <br/>Kenyamanan.
+        </h1>
+        <p>Terbuat dari Aluminium Berkualitas, untuk Hunian yang Lebih Berkelas.</p>
+        <div class="home-links">
+          <div class="first">
+            <a
+              href="#"
+              onclick="scrollToSection(event, 'products', 'product-nav')"
+              >Beli Sekarang</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-shop" id="products">
+      <div class="shop-links">
+        <div><h2>Daftar Produk</h2></div>
+        <div class="links">
+          <li
+            class="active link-menu"
+            onclick="setActive(this)"
+            data-filter="all"
+          >
+            Semua
+          </li>
+          <li
+            class="link-menu"
+            data-filter=".roti-bagel"
+            onclick="setActive(this)"
+          >
+            Pintu Jendela
+          </li>
+          <li
+            class="link-menu"
+            data-filter=".sandwich"
+            onclick="setActive(this)"
+          >
+            Rak
+          </li>
+          <li
+            class="link-menu"
+            data-filter=".focaccia"
+            onclick="setActive(this)"
+          >
+            Lemari
+          </li>
+        </div>
+      </div>
+      <div class="shop-flex consts">
+        <div class="shop1 mix sandwich">
+          <div class="shop-image">
+            <img src="assets/images/products/2-lapis.png" alt="Roti Sandwich" />
+          </div>
+          <h2>Rak sepatu</h2>
+          <div class="d-flex justify-content-between">
+            <article>Konsultasi Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(283)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix sandwich">
+          <div class="shop-image">
+            <img src="assets/images/products/3-lapis.png" alt="Roti Sandwich" />
+          </div>
+          <h2>Rak piring modern</h2>
+          <div class="d-flex justify-content-between">
+            <article>Konsultasi Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(999+)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix sandwich">
+          <div class="shop-image">
+            <img
+              src="assets/images/products/segitiga.png"
+              alt="Roti Sandwich"
+            />
+          </div>
+          <h2>Rak piring elegan</h2>
+          <div class="d-flex justify-content-between">
+            <article>Konsultasi Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(452)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix sandwich">
+          <div class="shop-image">
+            <img src="assets/images/products/panjang.png" alt="Roti Sandwich" />
+          </div>
+          <h2>Rak Sepatu kaca bermotif</h2>
+          <div class="d-flex justify-content-between">
+            <article>Konsultasi Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(459)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img
+              src="assets/images/products/bagel-salmon.png"
+              alt="Roti Bagel"
+            />
+          </div>
+          <h2>Pintu lisplang kaca</h2>
+          <div class="d-flex justify-content-between">
+            <article>Konsultasi Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(999+)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img
+              src="assets/images/products/bagel-vanila.png"
+              alt="Roti Bagel"
+            />
+          </div>
+          <h2>Pintu lisplang skat 3</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(879)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img src="assets/images/products/bagel.png" alt="Roti Bagel" />
+          </div>
+          <h2>Pintu kaca burem 6 kotak </h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(785)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img src="assets/images/products/bagel-2.png" alt="Roti Bagel" />
+          </div>
+          <h2>Pintu Kuputarung</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(352)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img src="assets/images/products/bagel-3.png" alt="Roti Bagel" />
+          </div>
+          <h2>Pintu Full lisplang</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(352)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img src="assets/images/products/bagel-6.png" alt="Roti Bagel" />
+          </div>
+          <h2>Jendela Polos</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(352)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+             >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img src="assets/images/products/bagel-4.png" alt="Roti Bagel" />
+          </div>
+          <h2>Jendela casement</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(352)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+             >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix roti-bagel">
+          <div class="shop-image">
+            <img src="assets/images/products/bagel-5.png" alt="Roti Bagel" />
+          </div>
+          <h2>5 daun Jendela casement</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(352)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix focaccia">
+          <div class="shop-image">
+            <img
+              src="assets/images/products/fokacia-salmon.png"
+              alt="Focaccia"
+            />
+          </div>
+          
+          <h2>Lemari polos 3 pintu</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(999+)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix focaccia">
+          <div class="shop-image">
+            <img src="assets/images/products/fokacia.png" alt="Focaccia" />
+          </div>
+          <h2>Lemari motif bunga 2PT </h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang </article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(87)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        <div class="shop1 mix focaccia">
+          <div class="shop-image">
+            <img src="assets/images/products/fokacia2.png" alt="Focaccia" />
+          </div>
+          <h2>Lemari motif bunga 3PT</h2>
+          <div class="d-flex justify-content-between">
+            <article>pesan sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(42)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+        
+         <div class="shop1 mix focaccia">
+          <div class="shop-image">
+            <img src="assets/images/products/fokacia3.png" alt="Focaccia" />
+          </div>
+          <h2>Lemari polos 1PT</h2>
+          <div class="d-flex justify-content-between">
+            <article>pesan sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(42)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+         </div>
+        
+        <div class="shop1 mix focaccia">
+          <div class="shop-image">
+            <img
+              src="assets/images/products/foccacia-original.png"
+              alt="Focaccia"
+            />
+          </div>
+          <h2>Lemari polos 2PT</h2>
+          <div class="d-flex justify-content-between">
+            <article>Pesan Sekarang</article>
+            <div
+              class="d-flex mb-3 align-items-center gap-1 justify-content-center"
+            >
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(644)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="sendWhatsAppMessage(this)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="bg-menu" id="menu">
+      <div class="menu-title">
+        <section>Pricelist</section>
+        <h2>Daftar Etalase</h2>
+        <hr />
+      </div>
+      <div class="menu-flex">
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/americano.png" alt="" />
+          </div>
+          <div><h4>Etalase mini 50×30×40</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 370.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/cappucino.png" alt="" />
+          </div>
+          <div><h4>Etalase 105×150×38</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 1.950.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/coffelatte.png" alt="" />
+          </div>
+          <div><h4>Etalase 105×200×38</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 2.550.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/espresso.png" alt="" />
+          </div>
+          <div><h4>Etalase 50×35×50</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 500.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/kopisusuvanilla.png" alt="" />
+          </div>
+          <div><h4>Etalase 105×100×38<</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 1.150.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/espresso.png" alt="" />
+          </div>
+          <div><h4>Etalase 60×35×40</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 425.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/americano.png" alt="" />
+          </div>
+          <div><h4>Etalase mini 40×30×40</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 350.000</h4></div>
+        </div>
+        <div class="menu1">
+          <div class="small-image">
+            <img src="assets/images/products/vanillalatte.png" alt="" />
+          </div>
+          <div><h4>70×35×50</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 600.000</h4></div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-gallery" id="galery">
+      <div class="gallery-flex">
+        <div class="image-one event">
+          <img src="assets/images/others/gallery-1.jpg" alt="" />
+          <div class="overlay"></div>
+        </div>
+        <div class="inside-gallery">
+          <div class="left">
+            <div class="event">
+              <img src="assets/images/others/gallery-2.jpg" alt="" />
+              <div class="overlay"></div>
+            </div>
+            <div class="event">
+              <img src="assets/images/others/gallery-3.jpg" alt="" />
+              <div class="overlay"></div>
+            </div>
+          </div>
+          <div class="right">
+            <div class="event">
+              <img src="assets/images/others/gallery-4.jpg" alt="" />
+              <div class="overlay"></div>
+            </div>
+            <div class="event">
+              <img src="assets/images/others/gallery-5.jpg" alt="" />
+              <div class="overlay"></div>
+            </div>
+          </div>
+        </div>
+        <div class="last-image event">
+          <img src="assets/images/others/gallery-6.jpg" alt="" />
+          <div class="overlay"></div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-about" id="services">
+      <div class="about-flex">
+        <div class="about1">
+          <div>
+            <img
+              src="assets/images/others/left-footer-image.jpg"
+              alt="footer-image-2"
+            />
+          </div>
+          <div class="about1-txt">
+            <h3 style="letter-spacing: 2px">Cara Pemesanan</h3>
+            <div class="txt-inside">
+              <section>Melalui WhatsApp</section>
+              <section>085198353701</section>
+            </div>
+            <div class="txt-inside">
+              <section>Media Sosial</section>
+              <section class="text-end">
+                Lihat Produk Kami
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="about1">
+          <div>
+            <img
+              src="assets/images/others/right-footer-image.jpg"
+              alt="footer-image-2"
+            />
+          </div>
+          <div class="about1-txt">
+            <h3 style="letter-spacing: 2px">Jam Operasional</h3>
+            <div class="txt-inside">
+              <section>Senin-Sabtu</section>
+              <section>08.00 - 17.00 WIB</section>
+            </div>
+            <div class="txt-inside">
+              <section>Hari Minggu</section>
+              <section>WhatsApp (Tidak ada produksi)</section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="faq" id="faq" style="max-width: 90%; margin: 0 auto">
+      <h2 class="faq-title">Pertanyaan yang Sering di Tanyakan</h2>
+      <div
+        class="accordion"
+        style="
+          --bs-accordion-bg: #edf2f7;
+          --bs-accordion-color: #000;
+          --bs-accordion-border-color: #c7a17a;
+          --bs-accordion-btn-color: #edf2f7;
+          --bs-accordion-active-bg: #c7a17a;
+          --bs-accordion-btn-focus-box-shadow: none;
+        "
+        id="faq"
+      >
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              Apa saja produk aluminium yang tersedia?
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Kami menyediakan berbagai produk furniture aluminium, seperti etalase, lemari pakaian, rak sepatu, rak buku, rak piring, pintu, jendela aluminium, dan berbagai produk lainnya.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              Apakah bisa memesan furniture aluminium sesuai desain sendiri?
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              <strong>Ya,</strong> kami menerima pesanan furniture aluminium custom sesuai desain, model, dan kebutuhan pelanggan. Anda juga bisa mengirimkan foto referensi produk yang diinginkan.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+              Apakah ukuran produk bisa disesuaikan?
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Tentu, ukuran produk dapat disesuaikan dengan kebutuhan dan ukuran ruangan pelanggan.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFour"
+              aria-expanded="false"
+              aria-controls="collapseFour"
+            >
+              Bagaimana cara mengetahui harga produk?
+            </button>
+          </h2>
+          <div
+            id="collapseFour"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Harga produk menyesuaikan jenis barang, ukuran, desain, dan bahan yang digunakan. Silakan hubungi kami untuk mendapatkan informasi harga.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFive"
+              aria-expanded="false"
+              aria-controls="collapseFive"
+            >
+              Bagaimana jika saya ingin mengajukan komplain atau saran?
+            </button>
+          </h2>
+          <div
+            id="collapseFive"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Kami selalu terbuka untuk mendengar masukan Anda! Silakan hubungi
+              kami melalui email di contact@aluminiumjaya23@gmail.com atau melalui nomor
+              telepon/WhatsApp kami di 085198353701.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseSix"
+              aria-expanded="false"
+              aria-controls="collapseSix"
+            >
+              Apakah menerima pesanan dalam jumlah banyak?
+            </button>
+          </h2>
+          <div
+            id="collapseSix"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              <strong>Ya, </strong> silakan hubungi kami untuk konsultasi pemesanan furniture aluminium dalam jumlah banyak.
+6. Apakah melayani pengiriman?
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseSeven"
+              aria-expanded="false"
+              aria-controls="collapseSeven"
+            >
+              Berapa lama proses pengerjaan pesanan?
+            </button>
+          </h2>
+          <div
+            id="collapseSeven"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Waktu pengerjaan menyesuaikan jenis produk, ukuran, desain, dan jumlah pesanan. Estimasi pengerjaan dapat dikonsultasikan sebelum pemesanan.
+              <ul class="list-unstyled mt-3">
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseEight"
+              aria-expanded="false"
+              aria-controls="collapseEight"
+            >
+              Bagaimana cara melakukan pemesanan?
+            </button>
+          </h2>
+          <div
+            id="collapseEight"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Anda dapat menghubungi Sumber Barokah Raelfan melalui WhatsApp untuk berkonsultasi, mengirim desain, dan melakukan pemesanan.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer pb-3" id="about">
+      <div class="footer-flex">
+        <div class="footer-brand">
+          <div>
+            <h3
+              style="
+                font-family: 'Pushster', cursive;
+                font-weight: 700;
+                letter-spacing: 2px;
+              "
+            >
+              <i class="fa-solid fa-box-archive" style="color: #c7a17a"></i
+              >&nbsp;Sumber Barokah Raelfan
+            </h3>
+          </div>
+          <section style="line-height: 1.45rem; margin-top: 10px">
+            Menyediakan berbagai produk aluminium berkualitas, mulai dari etalase, lemari, pintu, jendela, hingga berbagai produk custom sesuai kebutuhan Anda.
+          </section>
+        </div>
+
+        <div class="flex-space-between" style="flex-wrap: wrap">
+          <div class="social-media">
+            <section>
+              <h3>Social Media</h3>
+              <span
+                ><a href="https://www.facebook.com/profile.php?id=100093474720451&mibextid=rS40aB7S9Ucbxw6v"
+                  ><i class="fab fa-facebook-square"></i>&ensp;Facebook</a
+                ></span
+              >
+              <span
+                ><a href="https://www.facebook.com/resanda.salafsa?mibextid=rS40aB7S9Ucbxw6v"
+                  ><i class="fab fa-facebook-square"></i>&ensp;Facebook</a
+                ></span
+              >
+            </section>
+          </div>
+
+          <div class="contact">
+            <section>
+              <h3>Kontak Kami</h3>
+              <span
+                ><a href="https://wa.me/6285198353701"
+                  ><i class="fab fa-whatsapp"></i>&ensp;085198353701</a
+                ></span
+              >
+              <span>
+                <a href="aluminiumjaya23@gmail.com"
+                  ><i class="fa-regular fa-envelope"></i
+                  >&ensp;aluminiumjaya23@gmail.com</a
+                ></span
+              >
+            </section>
+          </div>
+
+          <div class="legalitas">
+            <section>
+              <h3>Legalitas</h3>
+              <span
+                ><a href="javascript:void(0)"
+                  ><i class="fa-solid fa-file-signature"></i>&ensp;Syarat &
+                  Ketentuan</a
+                ></span
+              >
+              <span
+                ><a href="javascript:void(0)"
+                  ><i class="fa-solid fa-user-shield"></i>&ensp;Kebijakan
+                  Privasi</a
+                ></span
+              >
+            </section>
+          </div>
+
+          <div class="outlet">
+            <section>
+              <h3>Lokasi Toko</h3>
+              <span
+                ><i class="fas fa-map-marker-alt"></i>&ensp;
+                Tlogobedah, Hulaan, Menganti, Gresik, Jawa Timur 61174</span
+              
+              
+              
+            </section>
+          </div>
+        </div>
+      </div>
+      <div
+        class="text-center copyright"
+        style="color: #edf2f7; margin-top: 4rem"
+      >
+        <p style="font-size: small">© 2026 Sumber Barokah Raelfan — Owned by Raelfan</p>
+      </div>
+    </div>
+    <script src="assets/js/mixitup.min.js"></script>
+    <script>
+      var mixer = mixitup(".consts");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+      function setActive(element) {
+        const links = document.querySelectorAll(".link-menu");
+        links.forEach((link) => link.classList.remove("active"));
+        element.classList.add("active");
+      }
+
+      function getGreeting() {
+        const hour = new Date().getHours();
+        if (hour >= 4 && hour < 12) {
+          return "selamat pagi";
+        } else if (hour >= 12 && hour < 15) {
+          return "selamat siang";
+        } else if (hour >= 15 && hour < 18) {
+          return "selamat sore";
+        } else {
+          return "selamat malam";
+        }
+      }
+
+      function sendWhatsAppMessage(button) {
+        const productName = button
+          .closest(".shop1")
+          .querySelector("h2").innerText;
+        const greeting = getGreeting();
+        const message = `Halo ${greeting}, saya mau pesan *${productName}*.`;
+        const phoneNumber = "6285198353701";
+        const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+          message
+        )}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function scrollToSection(event, sectionId, element) {
+        event.preventDefault();
+
+        const links = document.querySelectorAll("a");
+        links.forEach((link) => link.classList.remove("active"));
+
+        const activeLink = document.getElementById(element);
+        if (activeLink) {
+          activeLink.classList.add("active");
+        }
+
+        const targetElement = document.getElementById(sectionId);
+        const offset = -80;
+        const elementPosition =
+          targetElement.getBoundingClientRect().top + window.pageYOffset;
+        const offsetPosition = elementPosition + offset;
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth",
+        });
+      }
+    </script>
+  </body>
+</html>
